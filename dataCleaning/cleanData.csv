@@ -1,0 +1,9 @@
+Student_ID,Name,Age,Gender,Enrollment_Date,Score,Attendance_Rate
+101,Aarav Sharma,20.0,Male,2023-01-15,85.0,92.0
+102,Ananya Iyer,21.0,Female,2023-02-20,90.0,88.0
+103,Rohan Das,20.714285714285715,Unknown,2022-11-10,83.5,75.0
+104,Neha Patil,19.0,Female,2023-04-12,78.0,85.33333333333333
+105,Kabit Singh,22.0,Male,2023-05-15,65.0,82.0
+106,Priya Nair,21.0,Female,,88.0,90.0
+107,Siddharth Malhotra,23.0,Male,2022-08-30,83.5,85.0
+108,Meera Joshi,19.0,Female,2023-09-01,95.0,85.33333333333333
